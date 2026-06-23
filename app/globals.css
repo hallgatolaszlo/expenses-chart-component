@@ -1,0 +1,31 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+:root {
+	/* Colors */
+	--white: #ffffff;
+	--black: #000000;
+
+	--red-500: #ec775d;
+	--red-300: #ffa896;
+	--red-100: #f9ece2;
+
+	--brown-950: #382314;
+	--brown-400: #92857a;
+
+	--blue-300: #88bfc5;
+	--blue-200: #bee4e8;
+
+	/* Spacing */
+	--spacing-0: 0px;
+	--spacing-100: 8px;
+	--spacing-200: 16px;
+	--spacing-300: 24px;
+	--spacing-400: 32px;
+	--spacing-500: 40px;
+	--spacing-700: 56px;
+	--spacing-800: 64px;
+}

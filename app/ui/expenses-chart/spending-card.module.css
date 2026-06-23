@@ -1,0 +1,92 @@
+.spending-card {
+	background-color: var(--white);
+	width: 100%;
+	border-radius: 20px;
+	padding: var(--spacing-400) var(--spacing-500);
+	gap: var(--spacing-800);
+	display: flex;
+	flex-direction: column;
+}
+
+.spending-card > div {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-400);
+}
+
+.spending-title {
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 130%;
+	letter-spacing: 0px;
+	color: var(--brown-950);
+}
+
+.spending-hr {
+	width: 100%;
+	border: 1px solid var(--red-100);
+	border-radius: 1px;
+}
+
+.spending-summary {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+}
+
+.spending-summary-left,
+.spending-summary-right {
+	display: flex;
+	flex-direction: column;
+}
+
+.spending-summary-this-month,
+.spending-summary-last-month {
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 125%;
+	letter-spacing: 0px;
+	color: var(--brown-400);
+}
+
+.spending-summary-amount {
+	font-size: 48px;
+	font-weight: 700;
+	line-height: 130%;
+	letter-spacing: 0px;
+	color: var(--brown-950);
+}
+
+.spending-summary-change {
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 125%;
+	letter-spacing: 0px;
+	color: var(--brown-950);
+}
+
+@media screen and (max-width: 475px) {
+	.spending-card {
+		padding: var(--spacing-300) var(--spacing-200);
+		gap: var(--spacing-700);
+	}
+
+	.spending-title {
+		font-size: 24px;
+	}
+
+	.spending-summary-this-month,
+	.spending-summary-last-month {
+		font-size: 15px;
+		line-height: 135%;
+	}
+
+	.spending-summary-amount {
+		font-size: 32px;
+	}
+
+	.spending-summary-change {
+		font-size: 15px;
+		line-height: 135%;
+	}
+}
